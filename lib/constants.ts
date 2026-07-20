@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "UPLIFT CREATORS",
+  name: "UpLift Creators",
   tagline: "Brand Deals for Creators. Creator Partnerships for Brands.",
   description:
     "Talent agency connecting YouTube and Instagram creators with brand sponsorships. Commission-only model — we only earn when you earn.",
@@ -287,3 +287,151 @@ export const STATS = [
   { value: 98, suffix: "%", label: "Client Satisfaction" },
   { value: 24, suffix: "hr", label: "Avg. Turnaround" },
 ] as const;
+
+export const SERVICES = [
+  {
+    icon: "Video",
+    title: "Cinematic Video Editing",
+    description: "High-retention editing, sound design, color grading, and visual storytelling tailored to your style.",
+  },
+  {
+    icon: "Smartphone",
+    title: "Short-Form Content",
+    description: "Repurposing long-form content into viral TikToks, Instagram Reels, and YouTube Shorts.",
+  },
+  {
+    icon: "Image",
+    title: "Thumbnail & Packaging",
+    description: "Eye-catching, high-CTR thumbnail designs and title styling to maximize impressions and clicks.",
+  },
+  {
+    icon: "LineChart",
+    title: "Channel Growth & Strategy",
+    description: "Data-driven consulting, audience analysis, and content planning to scale your reach and views.",
+  },
+  {
+    icon: "Share2",
+    title: "Distribution & Socials",
+    description: "Complete management of multi-platform distribution to maximize your presence across all channels.",
+  },
+  {
+    icon: "Search",
+    title: "YouTube SEO & Optimization",
+    description: "Optimizing metadata, titles, descriptions, and tags to drive consistent search traffic.",
+  },
+] as const;
+
+export const SHOWCASE_CREATORS = [
+  {
+    name: "Ghoria Fraaz",
+    handle: "@ghoriafraaz",
+    platform: "YouTube" as const,
+    niche: "Editing Tutorials",
+    subscribers: "50K+",
+    description: "Premiere Pro & After Effects tutorials helping editors level up their craft.",
+    gradient: "from-red-500 to-orange-500",
+    avatarGradient: "from-red-400/20 to-orange-500/20",
+    photo: "", // Add creator photo path e.g. "/creators/ghoria.jpg"
+  },
+  {
+    name: "TechVault",
+    handle: "@techvault",
+    platform: "YouTube" as const,
+    niche: "Tech Reviews",
+    subscribers: "120K+",
+    description: "In-depth tech reviews and comparisons that audiences trust before buying.",
+    gradient: "from-blue-500 to-cyan-500",
+    avatarGradient: "from-blue-400/20 to-cyan-500/20",
+    photo: "",
+  },
+  {
+    name: "CodeCraft",
+    handle: "@codecraft",
+    platform: "YouTube" as const,
+    niche: "Programming Tutorials",
+    subscribers: "85K+",
+    description: "Full-stack development tutorials with real-world project builds.",
+    gradient: "from-emerald-500 to-teal-500",
+    avatarGradient: "from-emerald-400/20 to-teal-500/20",
+    photo: "",
+  },
+  {
+    name: "LifeLens",
+    handle: "@lifelens",
+    platform: "Instagram" as const,
+    niche: "Lifestyle & Productivity",
+    subscribers: "200K+",
+    description: "Aesthetic lifestyle content and productivity tips for the modern creator.",
+    gradient: "from-pink-500 to-rose-500",
+    avatarGradient: "from-pink-400/20 to-rose-500/20",
+    photo: "",
+  },
+  {
+    name: "GameZone",
+    handle: "@gamezone",
+    platform: "YouTube" as const,
+    niche: "Gaming",
+    subscribers: "300K+",
+    description: "Gaming reviews, walkthroughs, and entertaining commentary.",
+    gradient: "from-purple-500 to-violet-500",
+    avatarGradient: "from-purple-400/20 to-violet-500/20",
+    photo: "",
+  },
+  {
+    name: "MindMatters",
+    handle: "@mindmatters",
+    platform: "Instagram" as const,
+    niche: "Education & Wellness",
+    subscribers: "75K+",
+    description: "Science-backed mental health and personal development content.",
+    gradient: "from-amber-500 to-yellow-500",
+    avatarGradient: "from-amber-400/20 to-yellow-500/20",
+    photo: "",
+  },
+] as const;
+
+export const PARTNER_BRANDS = [
+  {
+    name: "NordVPN",
+    industry: "Cybersecurity",
+    description: "Leading VPN provider partnering with tech creators worldwide.",
+    gradient: "from-blue-600 to-indigo-600",
+    logoGradient: "from-blue-500/20 to-indigo-500/20",
+  },
+  {
+    name: "Skillshare",
+    industry: "Online Education",
+    description: "Creative learning platform connecting with tutorial creators.",
+    gradient: "from-emerald-500 to-green-600",
+    logoGradient: "from-emerald-500/20 to-green-600/20",
+  },
+  {
+    name: "Squarespace",
+    industry: "Web Hosting",
+    description: "Website builder empowering creators to build their online presence.",
+    gradient: "from-slate-600 to-zinc-700",
+    logoGradient: "from-slate-500/20 to-zinc-600/20",
+  },
+  {
+    name: "Epidemic Sound",
+    industry: "Music & Audio",
+    description: "Royalty-free music platform for content creators of all sizes.",
+    gradient: "from-violet-500 to-purple-600",
+    logoGradient: "from-violet-500/20 to-purple-600/20",
+  },
+  {
+    name: "Notion",
+    industry: "Productivity",
+    description: "All-in-one workspace sponsor for productivity-focused creators.",
+    gradient: "from-neutral-600 to-stone-700",
+    logoGradient: "from-neutral-500/20 to-stone-600/20",
+  },
+  {
+    name: "Hostinger",
+    industry: "Web Hosting",
+    description: "Affordable web hosting platform popular with tech tutorial creators.",
+    gradient: "from-indigo-500 to-blue-600",
+    logoGradient: "from-indigo-500/20 to-blue-600/20",
+  },
+] as const;
+

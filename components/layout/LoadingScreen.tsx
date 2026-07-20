@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import { SITE } from "@/lib/constants";
 
 export function LoadingScreen() {
@@ -27,9 +28,16 @@ export function LoadingScreen() {
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.5 }}
-            className="flex h-16 w-16 items-center justify-center rounded-2xl bg-white"
+            className="relative h-16 w-16 overflow-hidden rounded-2xl bg-white shadow-2xl shadow-primary/50"
           >
-            <span className="text-2xl font-black text-background">U</span>
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/50 to-primary/0 rounded-2xl blur-lg" />
+            <div className="absolute inset-0 bg-black/30 rounded-2xl" />
+            <Image
+              src="/logo.ico"
+              alt="UpLift Creators Logo"
+              fill
+              className="object-cover relative z-10 contrast-125 brightness-110"
+            />
           </motion.div>
           <motion.p
             initial={{ opacity: 0, y: 10 }}

@@ -1,4 +1,4 @@
-# UPLIFT CREATORS
+# UpLift Creators
 
 Premium content agency website for YouTubers, Instagram creators, and personal brands.
 

@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function Process() {
   return (
-    <section className="relative bg-surface/50 py-24 sm:py-32" aria-label="Our process">
+    <section id="process" className="relative bg-surface/50 py-24 sm:py-32" aria-label="Our process">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <SectionHeading
           label="How It Works"

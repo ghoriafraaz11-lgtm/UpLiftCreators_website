@@ -8,6 +8,8 @@ import { PageTransition } from "@/components/layout/PageTransition";
 import { Hero } from "@/sections/Hero";
 import { ForCreators } from "@/sections/ForCreators";
 import { ForBrands } from "@/sections/ForBrands";
+import { CreatorShowcase } from "@/sections/CreatorShowcase";
+import { BrandShowcase } from "@/sections/BrandShowcase";
 import { Process } from "@/sections/Process";
 import { FAQ } from "@/sections/FAQ";
 import { FinalCTA } from "@/sections/FinalCTA";
@@ -24,6 +26,8 @@ export default function Home() {
           <Hero />
           <ForCreators />
           <ForBrands />
+          <CreatorShowcase />
+          <BrandShowcase />
           <Process />
           <FAQ />
           <FinalCTA />

@@ -12,6 +12,7 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
 import { ArrowUpRight } from "lucide-react";
+import { scrollToSection } from "@/lib/utils";
 
 const iconMap: Record<string, LucideIcon> = {
   Users,
@@ -63,9 +64,7 @@ export function ForBrands() {
             <Button
               variant="primary"
               size="lg"
-              onClick={() =>
-                document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
-              }
+              onClick={() => scrollToSection("contact")}
             >
               Start a Campaign
               <ArrowUpRight size={18} className="ml-2" />

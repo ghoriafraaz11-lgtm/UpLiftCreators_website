@@ -7,6 +7,7 @@ import { GradientGlow } from "@/components/ui/GradientGlow";
 import { ParticlesBackground } from "@/components/ui/ParticlesBackground";
 import { HeroMockup } from "@/components/ui/HeroMockup";
 import { SITE } from "@/lib/constants";
+import { scrollToSection } from "@/lib/utils";
 
 export function Hero() {
   const { scrollY } = useScroll();
@@ -16,7 +17,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center overflow-hidden pt-24"
+      className="relative flex min-h-[calc(100vh-6rem)] items-center pt-24"
       aria-label="Hero"
     >
       <GradientGlow variant="hero" />
@@ -64,9 +65,7 @@ export function Hero() {
               <Button
                 variant="primary"
                 size="lg"
-                onClick={() =>
-                  document.getElementById("creators")?.scrollIntoView({ behavior: "smooth" })
-                }
+                onClick={() => scrollToSection("contact", "creator")}
               >
                 <User size={18} className="mr-2" />
                 Apply as a Creator
@@ -75,9 +74,7 @@ export function Hero() {
               <Button
                 variant="secondary"
                 size="lg"
-                onClick={() =>
-                  document.getElementById("brands")?.scrollIntoView({ behavior: "smooth" })
-                }
+                onClick={() => scrollToSection("contact", "brand")}
               >
                 <Building2 size={18} className="mr-2" />
                 Partner as a Brand

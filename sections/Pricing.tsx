@@ -5,7 +5,7 @@ import { Check, Sparkles } from "lucide-react";
 import { PRICING_PLANS } from "@/lib/constants";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { cn } from "@/lib/utils";
+import { cn, scrollToSection } from "@/lib/utils";
 
 export function Pricing() {
   return (
@@ -67,9 +67,7 @@ export function Pricing() {
                 variant={plan.highlighted ? "primary" : "secondary"}
                 size="lg"
                 className="w-full"
-                onClick={() =>
-                  document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
-                }
+                onClick={() => scrollToSection("contact")}
               >
                 {plan.cta}
               </Button>

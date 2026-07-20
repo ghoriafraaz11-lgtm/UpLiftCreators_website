@@ -1,4 +1,5 @@
 import { Instagram, Linkedin, Mail } from "lucide-react";
+import Image from "next/image";
 import { NAV_LINKS, SITE } from "@/lib/constants";
 
 export function Footer() {

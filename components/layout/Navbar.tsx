@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import { NAV_LINKS, SITE } from "@/lib/constants";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { Button } from "@/components/ui/Button";
-import { cn } from "@/lib/utils";
+import { cn, scrollToSection } from "@/lib/utils";
 
-const SECTION_IDS = ["home", "services", "portfolio", "pricing", "about", "contact"];
+const SECTION_IDS = ["home", "creators", "brands", "process", "contact"];
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -49,9 +50,16 @@ export function Navbar() {
             href="#home"
             className="group flex items-center gap-2 text-lg font-bold tracking-tight text-foreground"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-xs font-black text-background transition-transform duration-300 group-hover:scale-105">
-              U
-            </span>
+            <div className="relative h-8 w-8 overflow-hidden rounded-lg transition-transform duration-300 group-hover:scale-105 group-hover:shadow-xl group-hover:shadow-primary/60">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/40 to-primary/0 rounded-lg blur-md group-hover:blur-lg transition-all duration-300" />
+              <div className="absolute inset-0 bg-black/20 rounded-lg" />
+              <Image
+                src="/logo.ico"
+                alt="UpLift Creators Logo"
+                fill
+                className="object-cover relative z-10 contrast-125 brightness-110"
+              />
+            </div>
             <span className="hidden sm:inline">{SITE.name}</span>
           </a>
 
@@ -63,6 +71,10 @@ export function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    scrollToSection(sectionId);
+                  }}
                   className={cn(
                     "relative px-4 py-2 text-sm font-medium transition-colors duration-300",
                     isActive ? "text-foreground" : "text-muted hover:text-foreground"
@@ -86,11 +98,9 @@ export function Navbar() {
               variant="primary"
               size="sm"
               className="hidden sm:inline-flex"
-              onClick={() =>
-                document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
-              }
+              onClick={() => scrollToSection("contact")}
             >
-              Book Call
+              Let's Connect
               <ArrowUpRight size={16} />
             </Button>
 
@@ -131,7 +141,11 @@ export function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.1 + i * 0.05 }}
                   className="px-6 py-3 text-2xl font-medium text-foreground transition-colors hover:text-muted"
-                  onClick={() => setIsMobileOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setIsMobileOpen(false);
+                    scrollToSection(link.href.replace("#", ""));
+                  }}
                 >
                   {link.label}
                 </motion.a>
@@ -147,10 +161,10 @@ export function Navbar() {
                   size="lg"
                   onClick={() => {
                     setIsMobileOpen(false);
-                    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+                    scrollToSection("contact");
                   }}
                 >
-                  Book Call
+                  Let's Connect
                   <ArrowUpRight size={18} />
                 </Button>
               </motion.div>
